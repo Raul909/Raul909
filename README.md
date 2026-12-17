@@ -1,11 +1,13 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="">
+<img src="./assets/birds.jpg" width="100%" alt="Birds perched on crossing power lines against a blue sky, seen from the street below">
 
-# 👋 Hi, I'm Rahul Biswas
-### Backend Developer | Open Source Builder | AI/ML Explorer | DSA Enthusiast
+<sub>Birds on the wires, September 2023. I took this one.</sub>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=I+build+apps+people+can+actually+install;Linux+audio+in+Rust;AI+agents+and+developer+tools;Early+warnings+for+natural+hazards;Backend+systems+in+Python+and+Java)](https://github.com/Raul909?tab=repositories)
+# Hi, I'm Rahul Biswas
+### Backend developer. I make open-source apps, and I take photos.
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=making+Linux+sound+better;getting+four+coding+agents+into+one+chat;putting+flood+warnings+in+plain+words;sending+files+from+a+Mac+to+a+Nothing+Phone)](https://github.com/Raul909?tab=repositories)
 
 [![Follow](https://img.shields.io/github/followers/Raul909?style=for-the-badge&logo=github&label=Follow&color=70a5fd&labelColor=1a1b27)](https://github.com/Raul909)
 [![Stars](https://img.shields.io/github/stars/Raul909?style=for-the-badge&logo=apachespark&logoColor=bf91f3&label=Stars&color=bf91f3&labelColor=1a1b27&affiliations=OWNER)](https://github.com/Raul909?tab=repositories)
@@ -15,35 +17,30 @@
 
 ---
 
-## 🚀 About Me
+## About me
 
 ```python
 class RahulBiswas:
     def __init__(self):
         self.username = "Raul909"
-        self.role = "Backend Developer"
-        self.education = "B.Tech, IIEST Shibpur"
-        self.interests = ["Backend", "AI/ML", "DSA", "Open Source"]
-        self.building = ["FXSound for Linux", "Swarm IDE", "Tayari", "Nothing AirShare"]
-        self.off_duty = "Photography and video editing as Sirius ShutterUp"
-        self.status = "Open to freelance work & collaborations"
+        self.job = "backend developer"
+        self.studied = "Electronics & Telecom, IIEST Shibpur"
+        self.learning = ["system design", "deep learning"]
+        self.after_work = ["open source", "photography", "video editing"]
 
     def say_hi(self):
-        print("Thanks for dropping by! Let's build something amazing together 🚀")
-
-me = RahulBiswas()
-me.say_hi()
+        print("Thanks for stopping by. If something I made breaks, open an issue.")
 ```
 
 ---
 
-## 🌟 Featured Projects
+## Things I've made
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Raul909/FXSound_For_Linux"><img src="https://raw.githubusercontent.com/Raul909/FXSound_For_Linux/main/docs/screenshots/overview.png" width="100%" alt="FXSound for Linux: the equalizer and microphone tabs"></a>
-<h3>🎧 <a href="https://github.com/Raul909/FXSound_For_Linux">FXSound for Linux</a></h3>
+<h3><a href="https://github.com/Raul909/FXSound_For_Linux">FXSound for Linux</a></h3>
 <p>System-wide equalizer and sound enhancer for the Linux desktop, with noise suppression for calls.</p>
 <p>
 <img src="https://img.shields.io/github/stars/Raul909/FXSound_For_Linux?style=flat-square&color=bf91f3&labelColor=1a1b27" alt="Stars">
@@ -54,7 +51,7 @@ me.say_hi()
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Raul909/my_swarm_coder"><img src="https://raw.githubusercontent.com/Raul909/my_swarm_coder/main/docs/images/conversation.png" width="100%" alt="Swarm IDE: two coding agents sharing one conversation"></a>
-<h3>🐝 <a href="https://github.com/Raul909/my_swarm_coder">Swarm IDE</a></h3>
+<h3><a href="https://github.com/Raul909/my_swarm_coder">Swarm IDE</a></h3>
 <p>Claude Code, Codex, Gemini CLI and OpenCode in one conversation. Switch agents mid-task and keep the context.</p>
 <p>
 <img src="https://img.shields.io/github/v/release/Raul909/my_swarm_coder?style=flat-square&color=bf91f3&labelColor=1a1b27&label=release" alt="Latest release">
@@ -67,7 +64,7 @@ me.say_hi()
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Raul909/Tayari"><img src="https://raw.githubusercontent.com/Raul909/Tayari/main/docs/screenshots/dashboard.jpg" width="100%" alt="Tayari showing the hazards around Nairobi, Kenya"></a>
-<h3>🌍 <a href="https://github.com/Raul909/Tayari">Tayari</a></h3>
+<h3><a href="https://github.com/Raul909/Tayari">Tayari</a></h3>
 <p>Early warnings for nine natural hazards, anywhere on Earth, in plain words and local languages. Works offline.</p>
 <p>
 <img src="https://img.shields.io/github/v/release/Raul909/Tayari?style=flat-square&color=bf91f3&labelColor=1a1b27&label=release" alt="Latest release">
@@ -78,7 +75,7 @@ me.say_hi()
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Raul909/Nothing-Air-Share"><img src="./assets/airshare.svg" width="100%" alt="Nothing AirShare: an iPhone, a Mac and a Nothing Phone sharing files and clipboard over local Wi-Fi"></a>
-<h3>📲 <a href="https://github.com/Raul909/Nothing-Air-Share">Nothing AirShare</a></h3>
+<h3><a href="https://github.com/Raul909/Nothing-Air-Share">Nothing AirShare</a></h3>
 <p>AirDrop-style sharing and clipboard sync between Mac, iPhone and Nothing Phone. No cloud, no account.</p>
 <p>
 <img src="https://img.shields.io/github/v/release/Raul909/Nothing-Air-Share?style=flat-square&color=bf91f3&labelColor=1a1b27&label=release" alt="Latest release">
@@ -92,13 +89,13 @@ me.say_hi()
 
 <div align="center">
 
-**More to explore:** [AI ScrumBot](https://github.com/Raul909/AI-ScrumBot) · [Enterprise AI Assistant](https://github.com/Raul909/Enterprise-AI-assistant) · [3D Space Tic-Tac-Toe](https://github.com/Raul909/Tic-Tac-Toe-Space) ([play it](https://tic-tac-toe-space.pages.dev)) · [AI Outreach Agent](https://github.com/Raul909/AI_Business_Outreach_Agent)
+Also: [AI ScrumBot](https://github.com/Raul909/AI-ScrumBot) · [Enterprise AI Assistant](https://github.com/Raul909/Enterprise-AI-assistant) · [3D Space Tic-Tac-Toe](https://github.com/Raul909/Tic-Tac-Toe-Space) ([play it](https://tic-tac-toe-space.pages.dev)) · [AI Outreach Agent](https://github.com/Raul909/AI_Business_Outreach_Agent)
 
 </div>
 
 ---
 
-## 💻 Tech Stack
+## What I use
 
 <div align="center">
 
@@ -147,11 +144,9 @@ me.say_hi()
 
 ---
 
-## 📊 GitHub Statistics
+## On GitHub
 
 <div align="center">
-
-### 📈 Overview Metrics
 
 <table>
 <tr>
@@ -164,20 +159,14 @@ me.say_hi()
 </tr>
 </table>
 
-### 📅 Contribution Timeline
-
 <img width="100%" src="https://raw.githubusercontent.com/Raul909/Raul909/output/activity.svg" alt="Contributions per week over the last 12 months">
 
-### 💻 Language Proficiency
-
 <img width="65%" src="https://raw.githubusercontent.com/Raul909/Raul909/output/languages.svg" alt="Most used languages">
-
-### 🏆 Achievement Showcase
 
 <img width="100%" src="https://raw.githubusercontent.com/Raul909/Raul909/output/trophies.svg" alt="GitHub trophies">
 
 <details>
-<summary><b>📊 Detailed Analytics</b> (click to expand)</summary>
+<summary>More charts</summary>
 <br>
 <table>
 <tr>
@@ -195,7 +184,7 @@ me.say_hi()
 
 ---
 
-## 🧩 Competitive Programming
+## LeetCode
 
 <div align="center">
 
@@ -205,73 +194,50 @@ me.say_hi()
 
 ---
 
-## 🏅 Highlights
+## Along the way
 
-<div align="center">
-
-| 🏆 Highlight | 📌 Details | 📅 Year |
-|:---------|:-----------|:-------:|
-| **DATAHACK 1.0** | Winner, Course5i track | 2023 |
-| **Amazon ML Summer School** | Selected attendee | 2023 |
-| **Flipkart GRiD 5.0** | Level 2 qualifier | 2023 |
-| **Celebal Technologies** | Data Science Intern | 2023 |
-
-</div>
+- Won **DATAHACK 1.0** (Course5i track), 2023
+- Selected for **Amazon ML Summer School**, 2023
+- Reached Level 2 of **Flipkart GRiD 5.0**, 2023
+- Data science intern at **Celebal Technologies**, 2023
 
 ---
 
-## 🎯 Current Focus
-
-<div align="center">
-
-| 🎓 Learning | 🔨 Building | 🌱 Exploring |
-|:-----------:|:-----------:|:------------:|
-| Advanced DSA Patterns | Desktop Apps in Rust | Hugging Face Ecosystem |
-| Deep Learning | AI Agent Tools | Open Source Contributions |
-| System Design | Backend APIs | Cloud Technologies |
-
-</div>
-
----
-
-## 🤝 Let's Connect
+## Find me
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/rahul-biswas-580083212/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/RahulBi09095023)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sirius_shutterup/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCjsOF9jvN-39lHfgEnIWEbw)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Raul5756/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rahul-biswas-portfolio.pages.dev/)
 
-**💼 Open to:** Freelancing (AI/ML, Backend) · Open Source Collaboration · Research Projects · Hackathons
+I'm open to freelance backend and AI/ML work, research projects and hackathons.
 
 </div>
 
 ---
 
 <div align="center">
-
-### 🐍 Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Raul909/Raul909/output/github-contribution-grid-snake-dark.svg">
   <img width="100%" src="https://raw.githubusercontent.com/Raul909/Raul909/output/github-contribution-grid-snake.svg" alt="A snake eating its way through my contribution graph">
 </picture>
 
-### 🎨 Git Artwork
-
 <img src="./gitartwork.svg" alt="Git Artwork" width="100%">
-
-### 💭 Inspirational Quote
 
 > *"I am a cage, in search of a bird."*
 > — **Franz Kafka**
 
 ![Profile views](https://komarev.com/ghpvc/?username=Raul909&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS)
 
-**⭐ If something here is useful to you, star the repo and [follow me](https://github.com/Raul909) to see what I build next.**
+If one of these is useful to you, star it so I know. [Follow me](https://github.com/Raul909) to see the next one.
 
-<img src="./assets/footer.svg" width="100%" alt="">
+<img src="./assets/ridge.jpg" width="100%" alt="The sun setting behind a dark ridge under an orange sky">
+
+<sub>Last light, December 2025. Mine too.</sub>
 
 </div>
