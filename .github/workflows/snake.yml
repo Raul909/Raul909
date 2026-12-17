@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v3
       
       # Runs before snk: that action is a container and would leave dist/ owned by root.
-      - name: Draw the spectrum and mixer panels
+      - name: Build the profile cards
         run: python3 scripts/render_profile.py "$GITHUB_REPOSITORY_OWNER" dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
